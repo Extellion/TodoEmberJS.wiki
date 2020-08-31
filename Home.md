@@ -4,4 +4,7 @@ Welcome to the TodoEmberJS wiki!
 
 **@action [function(params)]**=> _An action is a JavaScript method that can be used from a template._
 
-I am having trouble re-redering the model after a delete. Probable cause: https://github.com/emberjs/ember.js/issues/11880 => currently investigating to understand it.
+(1) I am having trouble re-redering the model after a delete. Probable cause: https://github.com/emberjs/ember.js/issues/11880 => currently investigating to understand it.
+
+--- UPDATE --- 
+(1) found a dirty workaround: I stopped using the `model` from `app/routes/todo.js` and used a variable inside the `app/components/todo-app.js` and it works, it re-render the view. Now I have to isolate the side effect/behaviour between the two different approaches. 
