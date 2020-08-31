@@ -4,3 +4,4 @@ Welcome to the TodoEmberJS wiki!
 
 **@action [function(params)]**=> _An action is a JavaScript method that can be used from a template._
 
+I am having trouble re-redering the model after a delete. Probable cause: https://github.com/emberjs/ember.js/issues/11880 => currently investigating to understand it.
