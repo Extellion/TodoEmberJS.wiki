@@ -17,3 +17,4 @@ Notable article found:
 3. [What are Controllers used for in Ember.js?](https://medium.com/ember-ish/what-are-controllers-used-for-in-ember-js-cba712bf3b3e)
 4. [Application Design in Ember.js](https://www.codementor.io/@bryancrotaz/reusable-maintainable-design-emberjs-architecture-du108148k)
 5. [Ember-JS Doc](https://guides.emberjs.com/release/)
+6. [The Ember.js testing guide, I made for myself](https://medium.com/@sarbbottam/the-ember-js-testing-guide-i-made-for-myself-c9a073a0c718)
